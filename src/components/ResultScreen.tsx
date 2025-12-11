@@ -106,37 +106,37 @@ export function ResultScreen({ result, onRestart, onBackToMenu, onViewLeaderboar
           <h2 className="text-red-700 mb-4 text-center">📊 Chỉ số Marx</h2>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
             <div className="bg-blue-50 border-2 border-blue-200 rounded-xl p-4 text-center">
-              <div className="text-blue-700 text-sm mb-1">Labor-time</div>
+              <div className="text-blue-700 text-sm mb-1">Tổng thời gian lao động</div>
               <div className="text-3xl text-blue-800">{result.laborTime.toFixed(0)}</div>
               <div className="text-xs text-gray-500 mt-1">Tổng thời gian lao động</div>
             </div>
 
             <div className="bg-green-50 border-2 border-green-200 rounded-xl p-4 text-center">
-              <div className="text-green-700 text-sm mb-1">Necessary Labor</div>
+              <div className="text-green-700 text-sm mb-1">Lao động cần thiết</div>
               <div className="text-3xl text-green-800">{result.necessaryLabor.toFixed(0)}</div>
               <div className="text-xs text-gray-500 mt-1">Lao động cần thiết</div>
             </div>
 
             <div className="bg-orange-50 border-2 border-orange-200 rounded-xl p-4 text-center">
-              <div className="text-orange-700 text-sm mb-1">Surplus Labor</div>
+              <div className="text-orange-700 text-sm mb-1">Lao động thặng dư</div>
               <div className="text-3xl text-orange-800">{result.surplusLabor.toFixed(0)}</div>
               <div className="text-xs text-gray-500 mt-1">Lao động thặng dư</div>
             </div>
 
             <div className="bg-red-50 border-2 border-red-200 rounded-xl p-4 text-center">
-              <div className="text-red-700 text-sm mb-1">Surplus Value (M')</div>
+              <div className="text-red-700 text-sm mb-1">Giá trị thặng dư</div>
               <div className="text-3xl text-red-800">{result.surplusValue.toFixed(0)}</div>
               <div className="text-xs text-gray-500 mt-1">Giá trị thặng dư</div>
             </div>
 
             <div className="bg-purple-50 border-2 border-purple-200 rounded-xl p-4 text-center">
-              <div className="text-purple-700 text-sm mb-1">Rate M'/Ln</div>
+              <div className="text-purple-700 text-sm mb-1">Tỷ lệ bóc lột</div>
               <div className="text-3xl text-purple-800">{result.exploitationRate.toFixed(2)}</div>
               <div className="text-xs text-gray-500 mt-1">Tỷ lệ bóc lột</div>
             </div>
 
             <div className="bg-gray-50 border-2 border-gray-200 rounded-xl p-4 text-center">
-              <div className="text-gray-700 text-sm mb-1">Rounds</div>
+              <div className="text-gray-700 text-sm mb-1">Số vòng hoàn thành</div>
               <div className="text-3xl text-gray-800">{result.rounds}</div>
               <div className="text-xs text-gray-500 mt-1">Số vòng hoàn thành</div>
             </div>
@@ -148,15 +148,15 @@ export function ResultScreen({ result, onRestart, onBackToMenu, onViewLeaderboar
           <h3 className="text-gray-700 mb-4 text-center">Chỉ số cuối cùng</h3>
           <div className="grid grid-cols-3 gap-4">
             <div className="bg-blue-50 border-2 border-blue-200 rounded-xl p-4 text-center">
-              <div className="text-blue-700 text-sm mb-1">Capital (C)</div>
+              <div className="text-blue-700 text-sm mb-1">Tư bản sản xuất (C)</div>
               <div className="text-2xl text-blue-800">{result.finalC.toFixed(1)}</div>
             </div>
             <div className="bg-green-50 border-2 border-green-200 rounded-xl p-4 text-center">
-              <div className="text-green-700 text-sm mb-1">Labor (L)</div>
+              <div className="text-green-700 text-sm mb-1">Sức lao động (L)</div>
               <div className="text-2xl text-green-800">{result.finalL.toFixed(1)}</div>
             </div>
             <div className="bg-orange-50 border-2 border-orange-200 rounded-xl p-4 text-center">
-              <div className="text-orange-700 text-sm mb-1">Reproduction (R)</div>
+              <div className="text-orange-700 text-sm mb-1">Tái sản xuất (R)</div>
               <div className="text-2xl text-orange-800">{result.finalR.toFixed(1)}</div>
             </div>
           </div>
@@ -175,28 +175,37 @@ export function ResultScreen({ result, onRestart, onBackToMenu, onViewLeaderboar
 
         {/* Explanation */}
         <div className="bg-blue-50 border-2 border-blue-200 rounded-2xl p-6 mb-8">
-          <h4 className="text-blue-700 mb-3 text-center">📚 Giải thích</h4>
-          <div className="text-gray-700 text-sm leading-relaxed space-y-2">
-            <p>
-              <strong>Labor-time (Thời gian lao động):</strong> Tổng thời gian công nhân làm việc
-            </p>
-            <p>
-              <strong>Necessary Labor (Lao động cần thiết):</strong> Phần lao động để tái sản xuất sức lao động 
-              (tương đương tiền lương, phúc lợi)
-            </p>
-            <p>
-              <strong>Surplus Labor (Lao động thặng dư):</strong> Labor-time - Necessary Labor. 
-              Đây là nguồn gốc của lợi nhuận tư bản.
-            </p>
-            <p>
-              <strong>Surplus Value (M'):</strong> Giá trị được tạo ra từ Surplus Labor
-            </p>
-            <p>
-              <strong>Rate of Exploitation (M'/Ln):</strong> Tỷ lệ bóc lột = Surplus Labor / Necessary Labor. 
-              Càng cao nghĩa là công nhân bị bóc lột càng nặng.
-            </p>
-          </div>
-        </div>
+  <h4 className="text-blue-700 mb-3 text-center font-bold text-lg">📚 Giải thích Thuật ngữ</h4>
+  <div className="text-gray-700 text-sm leading-relaxed space-y-3">
+    <p>
+      <strong className="text-blue-800">1. Thời gian lao động:</strong> Tổng thời gian công nhân làm việc trong một chu kỳ.
+    </p>
+    <p>
+      <strong className="text-green-700">2. Lao động tất yếu (Necessary Labor):</strong> Phần thời gian công nhân tạo ra giá trị ngang bằng với sức lao động của mình (tương đương tiền lương nhận được).
+    </p>
+    <p>
+      <strong className="text-orange-700">3. Lao động thặng dư (Surplus Labor):</strong> 
+      <br/>
+      <span className="italic">Lao động thặng dư = Tổng thời gian - Lao động tất yếu.</span>
+      <br/>
+      Trong thời gian này, công nhân vẫn làm việc nhưng không được trả công. Đây là nguồn gốc của lợi nhuận.
+    </p>
+    <p>
+      <strong className="text-red-700">4. Giá trị thặng dư (m):</strong> Giá trị được tạo ra trong thời gian lao động thặng dư.
+    </p>
+    <div className="bg-white p-3 rounded-lg border border-blue-100">
+      <strong className="text-purple-700 block mb-1">5. Tỷ suất giá trị thặng dư (m'):</strong>
+      <div>Công thức: <code className="bg-gray-100 px-2 py-1 rounded font-mono text-red-600 font-bold">m' = m / v</code></div>
+      <ul className="list-disc pl-4 mt-1 text-gray-600">
+        <li><strong>m:</strong> Giá trị thặng dư</li>
+        <li><strong>v:</strong> Tư bản khả biến (Tiền lương/Lao động tất yếu)</li>
+      </ul>
+      <p className="mt-1 italic text-xs">
+        ➔ Tỷ lệ này càng cao nghĩa là mức độ bóc lột của nhà tư bản đối với công nhân càng nặng nề.
+      </p>
+    </div>
+  </div>
+</div>
 
         {/* Action Buttons */}
         <div className="space-y-4">

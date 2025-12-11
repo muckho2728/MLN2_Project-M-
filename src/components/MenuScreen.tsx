@@ -23,21 +23,21 @@ export function MenuScreen({ onStart, onViewLeaderboard }: MenuScreenProps) {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
             <div className="bg-white rounded-xl p-4 border-2 border-blue-200">
               <div className="text-4xl mb-2 text-center"></div>
-              <img alt="Tư bản sản xuất" className="w-36 h-36 object-contain" src="/src/img/BANK.png" />
-              <div className="text-blue-700 text-center mb-2">Capital (C)</div>
-              <p className="text-sm text-gray-600 text-center">Tư bản sản xuất</p>
+              <img alt="Tư bản sản xuất" className="w-36 h-36 object-contain" src="/img/BANK.png" />
+              <div className="text-blue-700 text-center mb-2">Tư bản sản xuất (C)</div>
+              
             </div>
             <div className="bg-white rounded-xl p-4 border-2 border-green-200">
               <div className="text-4xl mb-2 text-center"></div>
-              <img alt="Sức lao động" className="w-36 h-36 object-contain" src="/src/img/congnhan.png" />
-              <div className="text-green-700 text-center mb-2">Labor (L)</div>
-              <p className="text-sm text-gray-600 text-center">Sức lao động</p>
+              <img alt="Sức lao động" className="w-36 h-36 object-contain" src="/img/congnhan.png" />
+              <div className="text-green-700 text-center mb-2">Sức lao động (L)</div>
+          
             </div>
             <div className="bg-white rounded-xl p-4 border-2 border-orange-200">
               <div className="text-4xl mb-2 text-center"></div>
-              <img alt="Tái sản xuất sức lao động" className="w-36 h-36 object-contain" src="/src/img/nhamay.png" />
-              <div className="text-orange-700 text-center mb-2">Reproduction (R)</div>
-              <p className="text-sm text-gray-600 text-center">Tái sản xuất sức lao động</p>
+              <img alt="Tái sản xuất sức lao động" className="w-36 h-36 object-contain" src="/img/nhamay.png" />
+              <div className="text-orange-700 text-center mb-2">Tái sản xuất sức lao động (R)</div>
+           
             </div>
           </div>
 
@@ -84,9 +84,9 @@ export function MenuScreen({ onStart, onViewLeaderboard }: MenuScreenProps) {
         <div className="bg-gradient-to-br from-purple-50 to-pink-50 border-2 border-purple-200 rounded-2xl p-6 mb-8">
           <h3 className="text-purple-700 mb-3 text-center">📊 Đánh Giá Cuối Game</h3>
           <p className="text-gray-700 text-center">
-            Hệ thống sẽ tính toán <strong>Labor-time</strong>, <strong>Necessary labor</strong>, 
-            <strong> Surplus labor</strong>, <strong>Surplus value (M')</strong> và 
-            <strong> Rate of exploitation (M'/Ln)</strong> theo công thức của Karl Marx
+            Hệ thống sẽ tính toán <strong>Thời gian lao động </strong>, <strong>Lao động cần thiết</strong>, 
+            <strong> Lao động dư thừa</strong>, <strong>Giá trị thặng dư (m')</strong> và 
+            <strong> Tỉ lệ bóc lột (m/v)</strong> theo công thức của Karl Marx
           </p>
           <div className="mt-4 text-center text-sm text-gray-600">
             Xếp rank: S, A, B, C, D, F
